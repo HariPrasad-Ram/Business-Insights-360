@@ -117,13 +117,12 @@ Info
 🛟 Support
 Support
 <img width="1373" height="773" alt="Screenshot 2026-12-01 114542" src="https://github.com/user-attachments/assets/345d2ed2-9bac-4656-a406-60338e7b06e7" />
-
-
 📊 Key Metrics Included (Examples from Report)
 Net Sales, GM%, Net Profit%
 Customer/Product/Segment performance tables
 Forecast Accuracy, Net Error, ABS Error
 Market share and channel/division revenue breakdowns (as shown in Executive insights layout)
+
 🔧 Workflow (What I Did)
 Collected and prepared datasets (multiple business domains)
 Cleaned and transformed data using Power Query
@@ -139,14 +138,15 @@ Performance tuning
 improved model efficiency and refresh performance
 Published and deployment readiness (Power BI Service style workflow)
 structured for scheduled refresh + secure sharing (concept reflected in tool-style design)
+
 🧠 Skills & Tools Used
 Power BI (dashboarding, modeling, publishing-ready design)
 DAX (measures, KPIs, time intelligence, growth metrics)
 Power Query (data prep, cleaning, automation)
 SQL + Excel (supporting extraction/validation and source prep)
+
 💡 Business Value
 This dashboard helps:
-
 Executives track overall company health with one unified view
 Finance teams monitor profitability and performance trends
 Sales teams identify customer growth vs profitability trade-offs
