@@ -1,23 +1,20 @@
 # Business-Insights-360
-🚀 Business Insights 360 – AtliQ Hardwares Edition (Power BI)
-Business Insights 360 is an end-to-end Power BI solution built to replace slow, Excel-based reporting with a single, interactive dashboard that connects Finance, Sales, Marketing, Supply Chain, and Executive leadership into one consistent story.
+**🚀 Business Insights 360** – AtliQ Hardwares Edition (Power BI)
+Business Insights 360 is an end-to-end Power BI solution built to replace slow, Excel-based reporting with a single, interactive dashboard that connects **Finance**, **Sales**, **Marketing**, **Supply Chain**, and **Executive** leadership into one consistent story.
 
 AtliQ Hardwares was scaling fast, and decision-making needed to be faster than spreadsheets. This dashboard is designed to give leaders answers at a glance—with drilldowns, dynamic KPIs, and business-ready views across functions.
 
-📌 Project Overview
+**📌 Project Overview**
 The EV industry isn’t the only space moving fast—hardware distribution is a high-velocity business where late insights = lost money.
 <img width="1346" height="750" alt="Screenshot 2026-12-01 114307" src="https://github.com/user-attachments/assets/9e20c9b7-5a3f-4bb6-a855-26cd74fb9b54" />
 
-
-Home
-
 This project consolidates key business dimensions into one Power BI report:
 
-Executive View (top-level insights across the business)
-Finance View (P&L, profitability, trends)
-Sales View (customer performance + growth vs profitability)
-Marketing View (product performance + growth vs profitability)
-Supply Chain View (forecast accuracy, net error, risk indicators)
+**Executive View** (top-level insights across the business)
+**Finance View** (P&L, profitability, trends)
+**Sales View** (customer performance + growth vs profitability)
+**Marketing View** (product performance + growth vs profitability)
+**Supply Chain View** (forecast accuracy, net error, risk indicators)
 The report includes navigation-style pages and a “home/info” layout similar to a business tool interface.
 
 🧩 **Data Model (Relationships)**
@@ -30,7 +27,7 @@ Data Model <img width="1455" height="645" alt="Data Model" src="https://github.c
 Built a star-schema style model using fact tables (sales/forecast/expenses) and dimension tables (date, customer, product, market).
 Relationships were designed to support filter flow across all views.
 Added helper tables like refresh date / key measures to improve usability and reporting clarity.
-🎯 Problem Statement
+**🎯 Problem Statement**
 AtliQ Hardwares needed to transition from Excel-heavy reporting to a scalable BI system that could:
 
 reduce reporting time,
